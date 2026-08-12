@@ -8,14 +8,16 @@ void main() {
           title: Text("Exemplo", style: TextStyle(color: Colors.white)),
           backgroundColor: Colors.blue,
         ),
-        body: Column(children: [
+        body: ListView(children: [
           Container(
+            height: 50,
             width: double.maxFinite,
             decoration: BoxDecoration(
               color: Colors.deepPurpleAccent,
               borderRadius: BorderRadius.circular(50),
             ),
-            child: Row(
+            child: ListView(
+              scrollDirection: Axis.horizontal,
               children: [
                 Text(
                   "Testando",
@@ -45,12 +47,14 @@ void main() {
             ),
           ),
           Container(
+            height: 50,
             width: double.maxFinite,
             decoration: BoxDecoration(
               color: Colors.deepPurpleAccent,
               borderRadius: BorderRadius.circular(50),
             ),
-            child: Row(
+            child: ListView(
+              scrollDirection: Axis.horizontal,
               children: [
                 Text(
                   "Testando",
@@ -80,12 +84,14 @@ void main() {
             ),
           ),
           Container(
+            height: 50,
             width: double.maxFinite,
             decoration: BoxDecoration(
               color: Colors.pink,
               borderRadius: BorderRadius.circular(50),
             ),
-            child: Row(
+            child: ListView(
+              scrollDirection: Axis.horizontal,
               children: [
                 Text(
                   "Testando",
@@ -129,12 +135,14 @@ void main() {
             ],
           ),
           Container(
+            height: 50,
             width: double.maxFinite,
             decoration: BoxDecoration(
               color: Colors.deepPurpleAccent,
               borderRadius: BorderRadius.circular(50),
             ),
-            child: Row(
+            child: ListView(
+              scrollDirection: Axis.horizontal,
               children: [
                 Text(
                   "Testando",
@@ -171,12 +179,14 @@ void main() {
             ],
           ),
           Container(
+            height: 50,
             width: double.maxFinite,
             decoration: BoxDecoration(
               color: Colors.deepPurpleAccent,
               borderRadius: BorderRadius.circular(50),
             ),
-            child: Row(
+            child: ListView(
+              scrollDirection: Axis.horizontal,
               children: [
                 Text(
                   "Testando",
